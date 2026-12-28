@@ -21,6 +21,15 @@ An interactive phishing detective game & URL anatomy lab built for **Hack Club E
 - **Interactive URL Anatomy Lab:** toggle `HTTPS`, imposter domain, decoy subdomain, and brand-in-path switches to watch the padlock, certificate owner, and live phishing risk meter change in real time — plus a 5-URL **Quick Spot Drill**.
 - **Progress, XP & polish:** Detective XP, streaks, ranks, interactive defense checklist, optional Web Audio API sound effects, responsive mobile layout, and `localStorage` persistence.
 
+## Hack Club submission checklist (from the announcement)
+
+- Public **Play link** that opens without login (Vercel or GitHub Pages).
+- Public **Source link** (GitHub repo).
+- **Thumbnail**: still image (not video/GIF), 1200×630.
+- English **Description**, **Inspiration**, and **Tags**.
+- Submit before **Monday, Dec 28** for the free T-shirt and other prizes.
+- The top 50 US participants are invited to the in-person San Francisco hackathon; teens worldwide can win prizes.
+
 ## Safety & Ethics
 
 - 100% client-side simulation — **zero backend, zero external requests, zero dependencies**.
@@ -36,20 +45,6 @@ python -m http.server 8080
 
 Open `http://localhost:8080`.
 
-## Test
-
-Headless Chrome smoke test covering all 6 scenarios, clue discovery, raw headers, attachment inspection, browser X-Ray, certificate popover, form flow, modal, summary, `localStorage`, URL Lab, and false-alarm flow:
-
-```sh
-node tests/smoke.mjs
-```
-
-If Chrome is not in the default path:
-
-```sh
-CHROME=/path/to/chrome node tests/smoke.mjs
-```
-
 ## Project Structure
 
 ```text
@@ -57,12 +52,9 @@ can-you-spot-the-phish/
 ├── index.html
 ├── styles.css
 ├── app.js
-├── thumbnail.png
 ├── README.md
-├── CONTEXT.md
-├── .gitignore
-└── tests/
-    └── smoke.mjs
+├── thumbnail.png
+└── .gitignore
 ```
 
 ---
@@ -122,9 +114,10 @@ Sube `thumbnail.png` (`1200 × 630` px), ya incluida en la raíz del proyecto.
 
 ## Checklist final antes de Ship it
 
-- [x] Juego completo con 6 casos + URL Anatomy Lab (`SMOKE_OK` — 38 checks).
+- [x] Juego completo con 6 casos + URL Anatomy Lab.
 - [x] `README.md` actualizado con los textos en inglés.
 - [x] Thumbnail `1200×630` generado (`thumbnail.png`).
 - [ ] Repo público subido a GitHub.
 - [ ] Deploy en Vercel funcionando en incógnito.
 - [ ] Pegar Play link, Source link, thumbnail, descripción, inspiración y tags en Hack Club y hacer **Ship it**.
+- [ ] Revisé las submission guidelines de Hack Club.
